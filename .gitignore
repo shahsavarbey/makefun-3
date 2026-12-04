@@ -1,0 +1,5 @@
+.opencode/
+out/
+shots-tool.mjs
+test_game.js
+DESIGN.md
