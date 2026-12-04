@@ -33,9 +33,11 @@ SPELLDROP.RENDER = {
         this.ctx.textAlign = "center";
         this.ctx.textBaseline = "middle";
         this.ctx.fillText(label, x + w / 2, y + h / 2);
+        this.buttons.push({x, y, w, h, text: label});
     },
 
     renderTitleScreen() {
+        this.buttons = [];
         const { CANVAS, COLORS } = SPELLDROP.SPELLDROP;
         this.ctx.fillStyle = COLORS.BG;
         this.ctx.fillRect(0, 0, CANVAS.WIDTH, CANVAS.HEIGHT);
@@ -135,6 +137,7 @@ SPELLDROP.RENDER = {
     },
 
     renderGameOverScreen(state) {
+        this.buttons = [];
         const { CANVAS, COLORS } = SPELLDROP.SPELLDROP;
         this.ctx.fillStyle = COLORS.BG;
         this.ctx.fillRect(0, 0, CANVAS.WIDTH, CANVAS.HEIGHT);
